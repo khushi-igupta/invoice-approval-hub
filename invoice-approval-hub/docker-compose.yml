@@ -1,0 +1,6 @@
+services:
+  invoice-service:
+    build: ./invoice-service
+    ports:
+      - "80:80"
+    command: ["gg", "--modules", "./invoice_service/", "--projectKey", "${GRAFTCODE_PROJECT_KEY}"]

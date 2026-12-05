@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist-ssr/
+.vite/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+
+py-energy-service/
+react-hello-world/
+invoice-approval-hub/frontend/package-lock.json
